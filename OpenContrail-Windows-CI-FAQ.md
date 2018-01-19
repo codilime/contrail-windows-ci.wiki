@@ -17,7 +17,9 @@ _TODO_
 
 **How do I check the result of a completed Windows CI job?**
 
-_TODO_
+Click on the job name in Windows CI component or click on the link in the comment posted by Windows CI user.
+There you can find raw job/console log ("job-output.txt.gz").
+There are also other log files, depending on the job type.
 
 **I see that my change for the master branch has been verified for all Linux-based tests, but fails on Windows. Will "recheck no bug" comment trigger Windows CI?**
 

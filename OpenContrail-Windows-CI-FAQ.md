@@ -17,7 +17,7 @@ _TODO_
 
 **How do I check the result of a completed Windows CI job?**
 
-Click on the job name in Windows CI component or click on the link in the comment posted by Windows CI user.
+Click on the job name in CI results table or click on the link in the comment posted by Windows CI user.
 There you can find raw job/console log ("job-output.txt.gz").
 There are also other log files, depending on the job type.
 

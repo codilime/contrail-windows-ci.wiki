@@ -1,0 +1,42 @@
+**TODO: WIP**
+
+**I saw a comment from "Windows CI" user. What is it?**
+
+Next major release of OpenContrail (version 5.0) will contain initial support for Docker on Windows-based compute nodes (Docker on Windows Server 2016 to be specific)
+The Windows CI user reports results from jobs executed on a OpenContrail CI stack designed to build and run integration tests on Windows.
+Windows CI currently (as of **TODO: date**) supports building vRouter kernel module, vRouter Agent executable and Docker Driver Agent (equivalent of Nova Agent in OpenStack-based deployments) and running a set of specific integration tests.
+
+For a change to be fully verified, it needs a +1 vote from already existing CI systems (old CI and Zuul v3 CI) and from Windows CI.
++1 vote from Windows CI currently means that proposed change does not break build of Contrail components on Windows.
+
+For more information regarding Contrail on Windows architecture, please refer to https://github.com/codilime/contrail-vrouter/wiki.
+
+**How do I check the status of currently running Windows CI jobs?**
+
+_TODO_
+
+**How do I check the result of a completed Windows CI job?**
+
+_TODO_
+
+**I see that my change for the master branch has been verified for all Linux-based tests, but fails on Windows. Will "recheck no bug" comment trigger Windows CI?**
+
+_TODO_
+
+**I posted "recheck no bug" multiple times and Windows CI job still fails. It seems that my change really breaks Windows build. I do not have access to Windows machine. How can I fix it?**
+
+_TODO_
+
+**I see that my change for the master branch has a green “+1” in the “V” column in the change listing table, but it looks like it’s not verified yet. Why?**
+
+Changes for the master branch require Verified +1 vote from "Zuul", "Zuul v3 CI" and "Windows CI" accounts.
+The green "+1" appears after the first vote, so the other one can be still missing.
+You can check it on the change details page.
+
+**My review has all the required labels, but it is still not merged.**
+
+_TODO_
+
+**I have a question that is not answered here. What should I do?**
+
+Describe your problem on the **TODO** channel on Slack and someone from the Windows CI team will reach you for troubleshooting.
